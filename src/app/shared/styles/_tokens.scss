@@ -1,0 +1,120 @@
+// AEGIS design tokens — the single source of truth for color, type, spacing,
+// radii, shadows and motion. Components must consume these custom properties
+// only; no hardcoded hex/px values belong in component stylesheets. Swapping
+// a future real brand pass is a matter of editing this file alone.
+
+:root {
+  // ---- Color: neutral surface ramp ----
+  --aegis-color-bg: #f7f8fa;
+  --aegis-color-surface: #ffffff;
+  --aegis-color-surface-raised: #ffffff;
+  --aegis-color-border: #e2e5ea;
+  --aegis-color-border-strong: #c9cedb;
+
+  // ---- Color: text ----
+  --aegis-color-text: #1a1d29;
+  --aegis-color-text-muted: #5b6172;
+  --aegis-color-text-subtle: #8a90a1;
+  --aegis-color-text-on-accent: #ffffff;
+
+  // ---- Color: accent (the one brand color) ----
+  --aegis-color-accent: #3454d1;
+  --aegis-color-accent-hover: #2a44ab;
+  --aegis-color-accent-active: #21378a;
+  --aegis-color-accent-subtle: #eef1fd;
+
+  // ---- Color: semantic state ----
+  --aegis-color-success: #1c7d4d;
+  --aegis-color-success-bg: #e7f7ee;
+  --aegis-color-error: #b3261e;
+  --aegis-color-error-bg: #fdecea;
+  --aegis-color-warning: #92600a;
+  --aegis-color-warning-bg: #fff4e0;
+  --aegis-color-info: #1c5d99;
+  --aegis-color-info-bg: #e8f2fc;
+
+  --aegis-color-focus-ring: #3454d1;
+
+  // ---- Typography ----
+  --aegis-font-sans:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --aegis-font-mono: ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, monospace;
+
+  --aegis-text-xs: 0.75rem;
+  --aegis-text-sm: 0.875rem;
+  --aegis-text-base: 1rem;
+  --aegis-text-lg: 1.125rem;
+  --aegis-text-xl: 1.375rem;
+  --aegis-text-2xl: 1.75rem;
+
+  --aegis-leading-tight: 1.25;
+  --aegis-leading-normal: 1.5;
+  --aegis-leading-relaxed: 1.65;
+
+  --aegis-weight-regular: 400;
+  --aegis-weight-medium: 500;
+  --aegis-weight-semibold: 600;
+  --aegis-weight-bold: 700;
+
+  // ---- Spacing (8px base, 4px half-step) ----
+  --aegis-space-1: 0.25rem;
+  --aegis-space-2: 0.5rem;
+  --aegis-space-3: 0.75rem;
+  --aegis-space-4: 1rem;
+  --aegis-space-5: 1.5rem;
+  --aegis-space-6: 2rem;
+  --aegis-space-7: 3rem;
+  --aegis-space-8: 4rem;
+
+  // ---- Radii ----
+  --aegis-radius-sm: 6px;
+  --aegis-radius-md: 10px;
+  --aegis-radius-lg: 16px;
+  --aegis-radius-full: 999px;
+
+  // ---- Shadows ----
+  --aegis-shadow-sm: 0 1px 2px rgba(16, 20, 30, 0.06);
+  --aegis-shadow-md:
+    0 4px 16px rgba(16, 20, 30, 0.08),
+    0 1px 2px rgba(16, 20, 30, 0.06);
+  --aegis-shadow-focus: 0 0 0 3px rgba(52, 84, 209, 0.35);
+
+  // ---- Motion ----
+  --aegis-duration-fast: 120ms;
+  --aegis-duration-base: 200ms;
+  --aegis-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  // ---- Layout ----
+  --aegis-max-width-form: 26rem;
+  --aegis-max-width-content: 44rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --aegis-color-bg: #12141c;
+    --aegis-color-surface: #1a1d29;
+    --aegis-color-surface-raised: #20232f;
+    --aegis-color-border: #2c3040;
+    --aegis-color-border-strong: #3c4154;
+
+    --aegis-color-text: #eef0f5;
+    --aegis-color-text-muted: #a7acbd;
+    --aegis-color-text-subtle: #767c8f;
+
+    --aegis-color-accent: #6d87e6;
+    --aegis-color-accent-hover: #849bec;
+    --aegis-color-accent-active: #97abef;
+    --aegis-color-accent-subtle: #232a48;
+
+    --aegis-color-success: #4fbd85;
+    --aegis-color-success-bg: #123425;
+    --aegis-color-error: #e5776f;
+    --aegis-color-error-bg: #3a1917;
+    --aegis-color-warning: #e2ab53;
+    --aegis-color-warning-bg: #3a2a0d;
+    --aegis-color-info: #6badea;
+    --aegis-color-info-bg: #12283d;
+
+    --aegis-color-focus-ring: #849bec;
+  }
+}

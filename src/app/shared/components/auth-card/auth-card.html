@@ -1,0 +1,17 @@
+<div class="auth-shell">
+  <div class="auth-card">
+    <div class="auth-card__brand">
+      <span class="auth-card__mark" aria-hidden="true">AEGIS</span>
+    </div>
+    <h1 class="auth-card__title">{{ title() }}</h1>
+    @if (subtitle(); as text) {
+      <p class="auth-card__subtitle">{{ text }}</p>
+    }
+    <div class="auth-card__body">
+      <ng-content />
+    </div>
+    <div class="auth-card__footer">
+      <ng-content select="[auth-card-footer]" />
+    </div>
+  </div>
+</div>

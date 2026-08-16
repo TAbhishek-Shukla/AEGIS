@@ -1,0 +1,41 @@
+.session-shell {
+  min-height: 100dvh;
+  background: var(--aegis-color-bg);
+  padding: var(--aegis-space-5);
+  display: flex;
+  justify-content: center;
+}
+
+.session-shell__inner {
+  width: 100%;
+  max-width: var(--aegis-max-width-content);
+  display: flex;
+  flex-direction: column;
+  gap: var(--aegis-space-5);
+  padding-top: var(--aegis-space-6);
+}
+
+.session-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--aegis-space-4);
+}
+
+.session-header__mark {
+  font-size: var(--aegis-text-sm);
+  font-weight: var(--aegis-weight-bold);
+  letter-spacing: 0.16em;
+  color: var(--aegis-color-accent);
+}
+
+.session-header app-button {
+  width: auto;
+}
+
+.session-lede {
+  color: var(--aegis-color-text-muted);
+  font-size: var(--aegis-text-sm);
+  line-height: var(--aegis-leading-relaxed);
+  max-width: 48ch;
+}

@@ -1,0 +1,75 @@
+// Base element resets and cross-cutting utility classes. Kept separate from
+// _tokens.scss so token values can be swapped without touching structure.
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--aegis-color-bg);
+  color: var(--aegis-color-text);
+  font-family: var(--aegis-font-sans);
+  font-size: var(--aegis-text-base);
+  line-height: var(--aegis-leading-normal);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-weight: var(--aegis-weight-semibold);
+  line-height: var(--aegis-leading-tight);
+  color: var(--aegis-color-text);
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--aegis-color-accent);
+}
+
+button {
+  font-family: inherit;
+}
+
+// Keyboard-only focus ring — never removed without a replacement.
+:focus-visible {
+  outline: 2px solid var(--aegis-color-focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

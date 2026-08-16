@@ -1,0 +1,16 @@
+<div class="session-shell">
+  <div class="session-shell__inner">
+    <header class="session-header">
+      <span class="session-header__mark" aria-hidden="true">AEGIS</span>
+      <app-button variant="secondary" [loading]="loggingOut()" (pressed)="onLogout()">Log out</app-button>
+    </header>
+
+    <h1>You're signed in</h1>
+    <p class="session-lede">
+      This is a placeholder landing area — sso-backend does not yet expose a profile endpoint, so
+      only what your access token carries is shown below.
+    </p>
+
+    <app-claims-card [claims]="claims()" />
+  </div>
+</div>

@@ -1,0 +1,35 @@
+@if (claims(); as c) {
+  <div class="claims-card">
+    <p class="claims-card__label">Session information</p>
+    <dl class="claims">
+      <div class="claims__row">
+        <dt>User ID</dt>
+        <dd class="claims__mono">{{ c.sub }}</dd>
+      </div>
+      <div class="claims__row">
+        <dt>Application (client)</dt>
+        <dd class="claims__mono">{{ c.client_id }}</dd>
+      </div>
+      <div class="claims__row">
+        <dt>Roles</dt>
+        <dd class="claims__roles">
+          @if (c.roles.length) {
+            @for (role of c.roles; track role) {
+              <span class="claims__role">{{ role }}</span>
+            }
+          } @else {
+            <span class="claims__muted">none assigned</span>
+          }
+        </dd>
+      </div>
+      <div class="claims__row">
+        <dt>Session expires</dt>
+        <dd>{{ expiresAtLabel(c) }}</dd>
+      </div>
+    </dl>
+    <p class="claims-card__note">
+      Shown directly from your access token for reference. The backend independently verifies every
+      request — this display is not itself a verification.
+    </p>
+  </div>
+}

@@ -1,0 +1,78 @@
+.claims-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--aegis-space-5);
+  padding: var(--aegis-space-5);
+  border-radius: var(--aegis-radius-lg);
+  background: var(--aegis-color-surface);
+  border: 1px solid var(--aegis-color-border);
+  box-shadow: var(--aegis-shadow-sm);
+}
+
+.claims-card__label {
+  margin: 0;
+  font-size: var(--aegis-text-xs);
+  font-weight: var(--aegis-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--aegis-color-text-subtle);
+}
+
+.claims {
+  display: flex;
+  flex-direction: column;
+  gap: var(--aegis-space-4);
+  margin: 0;
+}
+
+.claims__row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--aegis-space-1);
+}
+
+.claims__row dt {
+  font-size: var(--aegis-text-xs);
+  font-weight: var(--aegis-weight-medium);
+  color: var(--aegis-color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.claims__row dd {
+  margin: 0;
+  font-size: var(--aegis-text-sm);
+  color: var(--aegis-color-text);
+}
+
+.claims__mono {
+  font-family: var(--aegis-font-mono);
+  word-break: break-all;
+}
+
+.claims__roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--aegis-space-2);
+}
+
+.claims__role {
+  display: inline-flex;
+  padding: var(--aegis-space-1) var(--aegis-space-3);
+  border-radius: var(--aegis-radius-full);
+  background: var(--aegis-color-accent-subtle);
+  color: var(--aegis-color-accent);
+  font-size: var(--aegis-text-xs);
+  font-weight: var(--aegis-weight-semibold);
+}
+
+.claims__muted {
+  color: var(--aegis-color-text-subtle);
+}
+
+.claims-card__note {
+  margin: 0;
+  font-size: var(--aegis-text-xs);
+  line-height: var(--aegis-leading-relaxed);
+  color: var(--aegis-color-text-subtle);
+}

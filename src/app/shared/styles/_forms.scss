@@ -1,0 +1,43 @@
+// Shared text-input styling, consumed by class name (`.aegis-input`) rather
+// than a wrapped Angular component — keeps native <input>/<select> elements
+// directly bindable to Reactive Forms and ARIA attributes in page
+// templates, while still drawing from the same design tokens as everything
+// else in shared/components.
+
+.aegis-input {
+  width: 100%;
+  height: 2.75rem;
+  padding: 0 var(--aegis-space-4);
+  border-radius: var(--aegis-radius-md);
+  border: 1px solid var(--aegis-color-border-strong);
+  background: var(--aegis-color-surface);
+  color: var(--aegis-color-text);
+  font-size: var(--aegis-text-base);
+  font-family: inherit;
+  transition:
+    border-color var(--aegis-duration-base) var(--aegis-easing-standard),
+    box-shadow var(--aegis-duration-base) var(--aegis-easing-standard);
+
+  &::placeholder {
+    color: var(--aegis-color-text-subtle);
+  }
+
+  &:focus-visible {
+    outline: none;
+    border-color: var(--aegis-color-accent);
+    box-shadow: var(--aegis-shadow-focus);
+  }
+
+  &[aria-invalid='true'] {
+    border-color: var(--aegis-color-error);
+  }
+
+  &[aria-invalid='true']:focus-visible {
+    box-shadow: 0 0 0 3px rgba(179, 38, 30, 0.25);
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}

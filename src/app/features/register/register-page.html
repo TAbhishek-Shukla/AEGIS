@@ -1,0 +1,63 @@
+<app-auth-card title="Create your AEGIS account" subtitle="Set up access for your organization's applications.">
+  @if (submitted()) {
+    <div class="alert-success" role="status">
+      <p>
+        If the provided details are valid, your registration has been received. Check your email for
+        next steps.
+      </p>
+    </div>
+  } @else {
+    <app-error-summary [message]="errorMessage()" />
+
+    <form [formGroup]="form" (ngSubmit)="onSubmit()" novalidate>
+      <div class="form-stack">
+        <app-form-field label="Full name" inputId="register-name" [errorMessage]="fieldErrorMessage(name, 'Name')">
+          <input
+            id="register-name"
+            class="aegis-input"
+            type="text"
+            formControlName="name"
+            autocomplete="name"
+            [attr.aria-invalid]="fieldErrorMessage(name, 'Name') ? 'true' : null"
+            [attr.aria-describedby]="fieldErrorMessage(name, 'Name') ? 'register-name-error' : null"
+          />
+        </app-form-field>
+
+        <app-form-field label="Email" inputId="register-email" [errorMessage]="fieldErrorMessage(email, 'Email')">
+          <input
+            id="register-email"
+            class="aegis-input"
+            type="email"
+            formControlName="email"
+            autocomplete="email"
+            [attr.aria-invalid]="fieldErrorMessage(email, 'Email') ? 'true' : null"
+            [attr.aria-describedby]="fieldErrorMessage(email, 'Email') ? 'register-email-error' : null"
+          />
+        </app-form-field>
+
+        <app-form-field
+          label="Password"
+          inputId="register-password"
+          hint="At least 8 characters."
+          [errorMessage]="fieldErrorMessage(password, 'Password')"
+        >
+          <input
+            id="register-password"
+            class="aegis-input"
+            type="password"
+            formControlName="password"
+            autocomplete="new-password"
+            [attr.aria-invalid]="fieldErrorMessage(password, 'Password') ? 'true' : null"
+            [attr.aria-describedby]="
+              fieldErrorMessage(password, 'Password') ? 'register-password-error' : 'register-password-hint'
+            "
+          />
+        </app-form-field>
+
+        <app-button type="submit" [loading]="submitting()">Create account</app-button>
+      </div>
+    </form>
+  }
+
+  <p auth-card-footer>Already have an account? <a routerLink="/login">Sign in</a></p>
+</app-auth-card>

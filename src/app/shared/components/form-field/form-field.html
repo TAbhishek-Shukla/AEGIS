@@ -1,0 +1,12 @@
+<div class="field">
+  <label class="field__label" [for]="inputId()">{{ label() }}</label>
+  <div class="field__control">
+    <ng-content />
+  </div>
+  @if (hint() && !errorMessage()) {
+    <p class="field__hint" [id]="inputId() + '-hint'">{{ hint() }}</p>
+  }
+  @if (errorMessage(); as error) {
+    <p class="field__error" [id]="inputId() + '-error'" role="alert">{{ error }}</p>
+  }
+</div>

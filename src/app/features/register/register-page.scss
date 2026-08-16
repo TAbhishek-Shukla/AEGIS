@@ -1,0 +1,19 @@
+.form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--aegis-space-5);
+}
+
+.alert-success {
+  padding: var(--aegis-space-4);
+  border-radius: var(--aegis-radius-md);
+  background: var(--aegis-color-success-bg);
+  border: 1px solid var(--aegis-color-success);
+  color: var(--aegis-color-success);
+  font-size: var(--aegis-text-sm);
+  line-height: var(--aegis-leading-relaxed);
+
+  p {
+    margin: 0;
+  }
+}
